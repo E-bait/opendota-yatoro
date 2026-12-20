@@ -31,15 +31,4 @@ Morphling лидирует среди трёх самых частых геро�
 
 ## Интерактивный дашборд
 
-[Streamlit-дашборд](dashboard/app.py) читает CSV матчей через DuckDB. В нём есть фильтры по режиму, году и герою, динамика винрейта, годовое сравнение героев, серии и экспорт матчей.
-
-Из корня проекта запусти:
-
-```bash
-source .venv/bin/activate
-python -m pip install -r dashboard/requirements.txt
-cd dashboard
-python -m streamlit run app.py --server.address 127.0.0.1
-```
-
-Открой http://127.0.0.1:8501. По умолчанию выбран Ranked All Draft.
+https://opendota-yatoro.onrender.com/
